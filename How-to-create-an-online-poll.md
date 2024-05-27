@@ -7,4 +7,4 @@
 
 # Participant
 - If you want to participate in a poll, you will have to be in the same network as your host
-- The server url and poll ID will be given to you by your host. 
+- The server url and poll ID will be given to you by your host
